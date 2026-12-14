@@ -16,19 +16,19 @@ Bac à sable perso : jeux, mods et outils testés sans cahier des charges.
 
 <!--START_SECTION:stack-->
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,rust,svelte,ts,c,python,js&perline=10" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=java,rust,svelte,ts,js,c,python&perline=10" alt="Stack" />
 </div>
 
 <div align="center">
 
-  ![Java](https://img.shields.io/badge/Java-50.4%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-  ![Rust](https://img.shields.io/badge/Rust-22.9%25-000000?style=for-the-badge&logo=rust&logoColor=white)
-  ![Svelte](https://img.shields.io/badge/Svelte-14.5%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-7.2%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-  ![C](https://img.shields.io/badge/C-1.5%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-  ![Python](https://img.shields.io/badge/Python-1.0%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![GLSL](https://img.shields.io/badge/GLSL-1.0%25-6E7681?style=for-the-badge)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-0.66%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![Java](https://img.shields.io/badge/Java-48.8%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+  ![Rust](https://img.shields.io/badge/Rust-22.2%25-000000?style=for-the-badge&logo=rust&logoColor=white)
+  ![Svelte](https://img.shields.io/badge/Svelte-14.0%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-6.9%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-3.6%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![C](https://img.shields.io/badge/C-1.4%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+  ![Python](https://img.shields.io/badge/Python-0.99%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![GLSL](https://img.shields.io/badge/GLSL-0.97%25-6E7681?style=for-the-badge)
 
 </div>
 <!--END_SECTION:stack-->
@@ -38,7 +38,7 @@ Bac à sable perso : jeux, mods et outils testés sans cahier des charges.
 <!--START_SECTION:stats-->
 <div align="center">
 
-  ![Repos_publics](https://img.shields.io/badge/Repos__publics-12-6C5CE7?style=for-the-badge&logo=github&logoColor=white)
+  ![Repos_publics](https://img.shields.io/badge/Repos__publics-13-6C5CE7?style=for-the-badge&logo=github&logoColor=white)
   ![Etoiles](https://img.shields.io/badge/Etoiles-0-F1C40F?style=for-the-badge&logo=github&logoColor=white)
   ![Langue_principale](https://img.shields.io/badge/Langue__principale-Java-00B894?style=for-the-badge)
   ![Langues](https://img.shields.io/badge/Langues-11-0984E3?style=for-the-badge)
@@ -49,7 +49,7 @@ Bac à sable perso : jeux, mods et outils testés sans cahier des charges.
 ## Activité récente
 
 <!--START_SECTION:activity-->
-_Aucune activité publique récente._
+1. 🚀 release publiée sur [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
