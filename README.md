@@ -49,7 +49,8 @@ Bac à sable perso : jeux, mods et outils testés sans cahier des charges.
 ## Activité récente
 
 <!--START_SECTION:activity-->
-1. 🚀 release publiée sur [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
+1. ⬆️ 1 commit poussé sur [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
+2. 🚀 release publiée sur [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
