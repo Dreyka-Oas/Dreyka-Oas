@@ -51,8 +51,9 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ 1 commit pushed to [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
-2. 🚀 release published on [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
+1. 🚀 release published on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+2. ⬆️ 1 commit pushed to [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
+3. 🚀 release published on [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
