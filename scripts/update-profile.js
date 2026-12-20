@@ -129,10 +129,10 @@ function buildStats(publicRepos, sortedAll) {
   const stars = publicRepos.reduce((a, r) => a + r.stargazerCount, 0);
   const top = sortedAll[0] ? sortedAll[0].name : '—';
   const b = [
-    ['Repos_publics', String(publicRepos.length), '6C5CE7', 'github'],
-    ['Etoiles', String(stars), 'F1C40F', 'github'],
-    ['Langue_principale', top, '00B894', null],
-    ['Langues', String(sortedAll.length), '0984E3', null],
+    ['Public_repos', String(publicRepos.length), '6C5CE7', 'github'],
+    ['Stars', String(stars), 'F1C40F', 'github'],
+    ['Main_language', top, '00B894', null],
+    ['Languages', String(sortedAll.length), '0984E3', null],
   ];
   const out = ['<div align="center">', ''];
   for (const [l, m, c, logo] of b) {
@@ -144,7 +144,7 @@ function buildStats(publicRepos, sortedAll) {
 
 async function fetchActivity() {
   const r = await fetch(`https://api.github.com/users/${USER}/events/public?per_page=100`, { headers: HEADERS });
-  if (!r.ok) return '_Aucune activité publique récente._';
+  if (!r.ok) return '_No recent public activity._';
   const events = await r.json();
   const emoji = {
     PushEvent: '⬆️', PullRequestEvent: '🔀', IssuesEvent: '🐛',
@@ -159,17 +159,17 @@ async function fetchActivity() {
     switch (ev.type) {
       case 'PushEvent': {
         const n = (ev.payload && ev.payload.commits ? ev.payload.commits.length : 1);
-        text = `${n} commit${n > 1 ? 's' : ''} poussé${n > 1 ? 's' : ''} sur`;
+        text = `${n} commit${n > 1 ? 's' : ''} pushed to`;
         break;
       }
-      case 'PullRequestEvent': text = `PR ${ev.payload.action} sur`; break;
-      case 'IssuesEvent':      text = `issue ${ev.payload.action} sur`; break;
-      case 'IssueCommentEvent':text = 'commentaire sur'; break;
-      case 'ReleaseEvent':     text = `release publiée sur`; break;
-      case 'CreateEvent':      text = `${ev.payload.ref_type} créé sur`; break;
-      case 'ForkEvent':        text = 'fork de'; break;
-      case 'WatchEvent':       text = 'étoile sur'; break;
-      case 'DeleteEvent':      text = `${ev.payload.ref_type} supprimé sur`; break;
+      case 'PullRequestEvent': text = `PR ${ev.payload.action} on`; break;
+      case 'IssuesEvent':      text = `issue ${ev.payload.action} on`; break;
+      case 'IssueCommentEvent':text = 'commented on'; break;
+      case 'ReleaseEvent':     text = 'release published on'; break;
+      case 'CreateEvent':      text = `${ev.payload.ref_type} created on`; break;
+      case 'ForkEvent':        text = 'forked'; break;
+      case 'WatchEvent':       text = 'starred'; break;
+      case 'DeleteEvent':      text = `${ev.payload.ref_type} deleted on`; break;
       default: continue;
     }
     const key = ev.type + '|' + repo + '|' + text;
@@ -178,7 +178,7 @@ async function fetchActivity() {
     lines.push(`${emoji[ev.type]} ${text} [${repo}](https://github.com/${repo})`);
     if (lines.length >= MAX_ACTIVITY) break;
   }
-  return lines.length ? lines.map((l, i) => `${i + 1}. ${l}`).join('\n') : '_Aucune activité publique récente._';
+  return lines.length ? lines.map((l, i) => `${i + 1}. ${l}`).join('\n') : '_No recent public activity._';
 }
 
 function inject(content, section, body) {

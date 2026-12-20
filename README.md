@@ -2,17 +2,19 @@
 
 # Dreyka Oas
 
-**Laboratoire créatif · Jeux, mods & outils expérimentaux**
+**Minecraft mods, games and tools**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=520&lines=Game+Dev+%26+Exp%C3%A9rimentations;Rust+%2F+Java+%2F+JS;Code+is+Art" alt="Typing SVG" />
+[All my links](https://linktr.ee/Dreyka_Oas) · [Modrinth](https://modrinth.com/user/DreykaOas) · [CurseForge](https://www.curseforge.com/members/dreykaoas_official/projects) · [Patreon](https://www.patreon.com/DreykaOas)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=520&lines=Minecraft+mods+and+games;Rust+%2F+Java+%2F+JS;Code+is+Art" alt="Typing SVG" />
 
 </div>
 
-## Le laboratoire
+## About
 
-Bac à sable perso : jeux, mods et outils testés sans cahier des charges.
+I make Minecraft mods, games and small tools, and I test new ideas here.
 
-## Stack technique
+## Tech stack
 
 <!--START_SECTION:stack-->
 <div align="center">
@@ -33,24 +35,24 @@ Bac à sable perso : jeux, mods et outils testés sans cahier des charges.
 </div>
 <!--END_SECTION:stack-->
 
-## GitHub en chiffres
+## GitHub in numbers
 
 <!--START_SECTION:stats-->
 <div align="center">
 
-  ![Repos_publics](https://img.shields.io/badge/Repos__publics-15-6C5CE7?style=for-the-badge&logo=github&logoColor=white)
-  ![Etoiles](https://img.shields.io/badge/Etoiles-0-F1C40F?style=for-the-badge&logo=github&logoColor=white)
-  ![Langue_principale](https://img.shields.io/badge/Langue__principale-Java-00B894?style=for-the-badge)
-  ![Langues](https://img.shields.io/badge/Langues-11-0984E3?style=for-the-badge)
+  ![Public_repos](https://img.shields.io/badge/Public__repos-15-6C5CE7?style=for-the-badge&logo=github&logoColor=white)
+  ![Stars](https://img.shields.io/badge/Stars-0-F1C40F?style=for-the-badge&logo=github&logoColor=white)
+  ![Main_language](https://img.shields.io/badge/Main__language-Java-00B894?style=for-the-badge)
+  ![Languages](https://img.shields.io/badge/Languages-11-0984E3?style=for-the-badge)
 
 </div>
 <!--END_SECTION:stats-->
 
-## Activité récente
+## Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ 1 commit poussé sur [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
-2. 🚀 release publiée sur [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
+1. ⬆️ 1 commit pushed to [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
+2. 🚀 release published on [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
