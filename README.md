@@ -21,14 +21,14 @@ Bac à sable perso : jeux, mods et outils testés sans cahier des charges.
 
 <div align="center">
 
-  ![Java](https://img.shields.io/badge/Java-48.8%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-  ![Rust](https://img.shields.io/badge/Rust-22.2%25-000000?style=for-the-badge&logo=rust&logoColor=white)
-  ![Svelte](https://img.shields.io/badge/Svelte-14.0%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-6.9%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-3.6%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![Java](https://img.shields.io/badge/Java-52.3%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+  ![Rust](https://img.shields.io/badge/Rust-20.7%25-000000?style=for-the-badge&logo=rust&logoColor=white)
+  ![Svelte](https://img.shields.io/badge/Svelte-13.1%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-6.5%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-3.3%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
   ![C](https://img.shields.io/badge/C-1.4%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-  ![Python](https://img.shields.io/badge/Python-0.99%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![GLSL](https://img.shields.io/badge/GLSL-0.97%25-6E7681?style=for-the-badge)
+  ![Python](https://img.shields.io/badge/Python-0.93%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![GLSL](https://img.shields.io/badge/GLSL-0.90%25-6E7681?style=for-the-badge)
 
 </div>
 <!--END_SECTION:stack-->
@@ -38,7 +38,7 @@ Bac à sable perso : jeux, mods et outils testés sans cahier des charges.
 <!--START_SECTION:stats-->
 <div align="center">
 
-  ![Repos_publics](https://img.shields.io/badge/Repos__publics-13-6C5CE7?style=for-the-badge&logo=github&logoColor=white)
+  ![Repos_publics](https://img.shields.io/badge/Repos__publics-15-6C5CE7?style=for-the-badge&logo=github&logoColor=white)
   ![Etoiles](https://img.shields.io/badge/Etoiles-0-F1C40F?style=for-the-badge&logo=github&logoColor=white)
   ![Langue_principale](https://img.shields.io/badge/Langue__principale-Java-00B894?style=for-the-badge)
   ![Langues](https://img.shields.io/badge/Langues-11-0984E3?style=for-the-badge)
