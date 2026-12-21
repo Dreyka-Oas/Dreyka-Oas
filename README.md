@@ -18,19 +18,19 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 
 <!--START_SECTION:stack-->
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,rust,svelte,ts,python,js,c&perline=10" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=java,rust,svelte,ts,python,js,css&perline=10" alt="Stack" />
 </div>
 
 <div align="center">
 
-  ![Java](https://img.shields.io/badge/Java-66.7%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-  ![Rust](https://img.shields.io/badge/Rust-11.4%25-000000?style=for-the-badge&logo=rust&logoColor=white)
-  ![Svelte](https://img.shields.io/badge/Svelte-7.2%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-5.9%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-  ![Python](https://img.shields.io/badge/Python-3.9%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-1.9%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  ![MDX](https://img.shields.io/badge/MDX-0.97%25-6E7681?style=for-the-badge)
-  ![C](https://img.shields.io/badge/C-0.75%25-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+  ![Java](https://img.shields.io/badge/Java-65.6%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+  ![Rust](https://img.shields.io/badge/Rust-11.2%25-000000?style=for-the-badge&logo=rust&logoColor=white)
+  ![Svelte](https://img.shields.io/badge/Svelte-7.1%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-6.7%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+  ![Python](https://img.shields.io/badge/Python-3.8%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-1.8%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![MDX](https://img.shields.io/badge/MDX-1.7%25-6E7681?style=for-the-badge)
+  ![CSS](https://img.shields.io/badge/CSS-0.77%25-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 </div>
 <!--END_SECTION:stack-->
@@ -51,12 +51,12 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-2. 🚀 release published on [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
-3. 🐛 issue opened on [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
-4. 🐛 issue labeled on [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
-5. 🚀 release published on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-6. ⬆️ 1 commit pushed to [Dreyka-Oas/fedora-updates](https://github.com/Dreyka-Oas/fedora-updates)
+1. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
+2. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+3. ✨ branch created on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+4. 🚀 release published on [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
+5. 🚀 release published on [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
+6. 🐛 issue opened on [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
