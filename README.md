@@ -52,11 +52,11 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 
 <!--START_SECTION:activity-->
 1. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
-2. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-3. ✨ branch created on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-4. 🚀 release published on [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
-5. 🚀 release published on [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
-6. 🐛 issue opened on [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
+2. ✨ branch created on [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
+3. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+4. ⬆️ 1 commit pushed to [Dreyka-Oas/Dreyka-Oas](https://github.com/Dreyka-Oas/Dreyka-Oas)
+5. ✨ branch created on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+6. 🚀 release published on [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
