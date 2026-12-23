@@ -51,12 +51,12 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
-2. ✨ branch created on [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
-3. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
-4. ✨ branch created on [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
-5. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-6. ⬆️ 1 commit pushed to [Dreyka-Oas/Dreyka-Oas](https://github.com/Dreyka-Oas/Dreyka-Oas)
+1. ⬆️ 1 commit pushed to [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
+2. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
+3. ✨ branch created on [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
+4. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
+5. ✨ branch created on [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
+6. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
