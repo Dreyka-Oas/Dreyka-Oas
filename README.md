@@ -51,10 +51,10 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ 1 commit pushed to [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
-2. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-3. 🚀 release published on [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
-4. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
+1. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+2. ⬆️ 1 commit pushed to [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
+3. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessHeights](https://github.com/Dreyka-Oas/BoundlessHeights)
+4. 🚀 release published on [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
 5. ✨ branch created on [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
 6. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
 <!--END_SECTION:activity-->
