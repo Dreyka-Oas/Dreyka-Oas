@@ -51,8 +51,8 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-2. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessCosmos](https://github.com/Dreyka-Oas/BoundlessCosmos)
+1. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessCosmos](https://github.com/Dreyka-Oas/BoundlessCosmos)
+2. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
 3. 🚀 release published on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
 4. 🗑️ tag deleted on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
 5. ⬆️ 1 commit pushed to [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
