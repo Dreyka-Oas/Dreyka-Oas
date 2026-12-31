@@ -24,7 +24,7 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 <div align="center">
 
   ![Java](https://img.shields.io/badge/Java-64.9%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-  ![Rust](https://img.shields.io/badge/Rust-10.6%25-000000?style=for-the-badge&logo=rust&logoColor=white)
+  ![Rust](https://img.shields.io/badge/Rust-10.5%25-000000?style=for-the-badge&logo=rust&logoColor=white)
   ![Svelte](https://img.shields.io/badge/Svelte-6.7%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
   ![TypeScript](https://img.shields.io/badge/TypeScript-6.4%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
   ![Python](https://img.shields.io/badge/Python-6.1%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -51,12 +51,12 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ 1 commit pushed to [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
-2. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
-3. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-4. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessCosmos](https://github.com/Dreyka-Oas/BoundlessCosmos)
-5. 🚀 release published on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-6. 🗑️ tag deleted on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+1. 🚀 release published on [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
+2. ⬆️ 1 commit pushed to [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
+3. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
+4. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+5. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessCosmos](https://github.com/Dreyka-Oas/BoundlessCosmos)
+6. 🚀 release published on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
