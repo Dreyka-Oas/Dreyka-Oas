@@ -23,14 +23,14 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 
 <div align="center">
 
-  ![Java](https://img.shields.io/badge/Java-64.9%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-  ![Rust](https://img.shields.io/badge/Rust-10.5%25-000000?style=for-the-badge&logo=rust&logoColor=white)
-  ![Svelte](https://img.shields.io/badge/Svelte-6.7%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-6.4%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-  ![Python](https://img.shields.io/badge/Python-6.1%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-1.7%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  ![MDX](https://img.shields.io/badge/MDX-1.6%25-6E7681?style=for-the-badge)
-  ![CSS](https://img.shields.io/badge/CSS-0.73%25-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  ![Java](https://img.shields.io/badge/Java-62.1%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+  ![Rust](https://img.shields.io/badge/Rust-12.3%25-000000?style=for-the-badge&logo=rust&logoColor=white)
+  ![Svelte](https://img.shields.io/badge/Svelte-7.8%25-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-7.4%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+  ![Python](https://img.shields.io/badge/Python-4.0%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-2.0%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![MDX](https://img.shields.io/badge/MDX-1.9%25-6E7681?style=for-the-badge)
+  ![CSS](https://img.shields.io/badge/CSS-0.85%25-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 </div>
 <!--END_SECTION:stack-->
@@ -40,7 +40,7 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 <!--START_SECTION:stats-->
 <div align="center">
 
-  ![Public_repos](https://img.shields.io/badge/Public__repos-17-6C5CE7?style=for-the-badge&logo=github&logoColor=white)
+  ![Public_repos](https://img.shields.io/badge/Public__repos-16-6C5CE7?style=for-the-badge&logo=github&logoColor=white)
   ![Stars](https://img.shields.io/badge/Stars-0-F1C40F?style=for-the-badge&logo=github&logoColor=white)
   ![Main_language](https://img.shields.io/badge/Main__language-Java-00B894?style=for-the-badge)
   ![Languages](https://img.shields.io/badge/Languages-12-0984E3?style=for-the-badge)
@@ -51,12 +51,12 @@ I make Minecraft mods, games and small tools, and I test new ideas here.
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🚀 release published on [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
-2. ⬆️ 1 commit pushed to [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
-3. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
-4. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
-5. ⬆️ 1 commit pushed to [Dreyka-Oas/BoundlessCosmos](https://github.com/Dreyka-Oas/BoundlessCosmos)
-6. 🚀 release published on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+1. ⬆️ 1 commit pushed to [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+2. 🚀 release published on [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
+3. ⬆️ 1 commit pushed to [Dreyka-Oas/OasCore](https://github.com/Dreyka-Oas/OasCore)
+4. ⬆️ 1 commit pushed to [Dreyka-Oas/CustomClearLag](https://github.com/Dreyka-Oas/CustomClearLag)
+5. 🚀 release published on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
+6. 🗑️ tag deleted on [Dreyka-Oas/MobsBlocker](https://github.com/Dreyka-Oas/MobsBlocker)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,7,8,9,10&height=100&section=footer" width="100%"/>
